@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.1.1 (December 11, 2026)
+
+- Updated `sharp` dependency to 0.35.5 ([#104](https://github.com/vseventer/sharp-cli/pull/104)).
+
 ## 6.1.0 (August 31, 2026)
 
 - Added a `{path}` output template for preserving directories matched by glob inputs ([#43](https://github.com/vseventer/sharp-cli/issues/43)).
