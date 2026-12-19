@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.1.2 (December 18, 2026)
+
+- Updated `sharp` dependency to 0.35.6.
+- Updated dependencies.
+
 ## 6.1.1 (December 11, 2026)
 
 - Updated `sharp` dependency to 0.35.5 ([#104](https://github.com/vseventer/sharp-cli/pull/104)).

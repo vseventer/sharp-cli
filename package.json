@@ -32,8 +32,8 @@
     "posttest": "nyc report --reporter=lcov"
   },
   "dependencies": {
-    "glob": "13.0.x",
-    "sharp": "0.35.5",
+    "glob": "15.0.x",
+    "sharp": "0.35.6",
     "yargs": "17.7.x"
   },
   "devDependencies": {
@@ -49,8 +49,10 @@
     "tempy": "3.2.x"
   },
   "overrides": {
-    "diff": "8.0.3",
-    "serialize-javascript": "7.1.1"
+    "mocha": {
+      "diff": "8.0.3",
+      "serialize-javascript": "7.1.1"
+    }
   },
   "engines": {
     "node": ">=20.10.0"
